@@ -1,0 +1,84 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { OutlineEffect } from 'three/addons/effects/OutlineEffect.js';
+import * as SU from 'three/addons/utils/SkeletonUtils.js';
+const W = 1080, H = 1920; const P = new URLSearchParams(location.search); const SC = +(P.get('s') || 0.5);
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setPixelRatio(1); r.setSize(W * SC, H * SC); r.outputColorSpace = THREE.SRGBColorSpace;
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(r.domElement);
+const INK = [0.30, 0.20, 0.08];
+const fx = new OutlineEffect(r, { defaultThickness: 0.004, defaultColor: INK });
+const ramp = new THREE.DataTexture(new Uint8Array([150, 150, 150, 255, 215, 215, 215, 255, 255, 255, 255, 255]), 3, 1);
+ramp.minFilter = ramp.magFilter = THREE.NearestFilter; ramp.needsUpdate = true;
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#F6D9B0');
+scene.add(new THREE.HemisphereLight('#fff6e8', '#c9b79a', 1.6));
+const sun = new THREE.DirectionalLight('#ffe7c2', 2.4); sun.position.set(-4, 7, 5); sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048); Object.assign(sun.shadow.camera, { left: -6, right: 6, top: 6, bottom: -6 }); sun.shadow.bias = -0.0005; scene.add(sun);
+function toon(root, tint) {
+  root.traverse(o => { if (!o.isMesh) return; o.castShadow = o.receiveShadow = true;
+    const s = o.material; const col = tint ? new THREE.Color(tint) : (s.color || new THREE.Color(1, 1, 1)).clone();
+    const m = new THREE.MeshToonMaterial({ color: col, map: tint ? null : (s.map || null), gradientMap: ramp });
+    m.userData.outlineParameters = { thickness: 0.004, color: INK }; o.material = m; });
+}
+function fit(root, h, axis = 'y') { root.updateMatrixWorld(true); const b = new THREE.Box3().setFromObject(root); const sz = b.getSize(new THREE.Vector3());
+  root.scale.multiplyScalar(h / sz[axis]); root.updateMatrixWorld(true); const b2 = new THREE.Box3().setFromObject(root); root.position.y -= b2.min.y; return root; }
+const L = new GLTFLoader(); const ld = (u) => L.loadAsync('/lib/' + u);
+// ground (sidewalk) + road strip
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(60, 60), new THREE.MeshToonMaterial({ color: '#d9c8a8', gradientMap: ramp })); ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+const mixers = []; const acts = {}; let ready = false;
+(async () => {
+  // buildings row behind
+  const bn = ['building_A', 'building_C', 'building_B', 'building_D'];
+  for (let i = 0; i < bn.length; i++) { const g = await ld(`shahar/kaykit/${bn[i]}_withoutBase.gltf`); const o = g.scene; toon(o); fit(o, 5.5 + (i % 2) * 1.2); o.position.set(-6 + i * 4, o.position.y, -6); scene.add(o); }
+  for (const x of [-3.4, 3.6]) { const g = await ld('shahar/kaykit/streetlight.gltf'); const o = g.scene; toon(o); fit(o, 3.2); o.position.set(x, o.position.y, -2.2); scene.add(o); }
+  // counter (kitchen cabinets) + hotdog + ketchup
+  for (const x of [-0.55, 0.55]) { const g = await ld('restoran/kitchencabinet.gltf'); const o = g.scene; toon(o); fit(o, 0.95); o.position.x = x; o.rotation.y = 0; scene.add(o); }
+  const hd = (await ld('ovqat/Junk_Hotdog.glb')).scene; hd.traverse(o => { if (o.isMesh) { o.geometry.computeBoundingBox(); } });
+  toon(hd, '#E6A85C'); fit(hd, 0.16); hd.position.set(-0.25, 0.95, 0.25); hd.rotation.y = 0.4; 
+  const sau = new THREE.Mesh(new THREE.CapsuleGeometry(0.045, 0.34, 6, 12), new THREE.MeshToonMaterial({ color: '#C2452D', gradientMap: ramp })); sau.rotation.z = Math.PI / 2; sau.rotation.y = 0.4; sau.position.set(-0.25, 1.1, 0.25); const hdG = new THREE.Group(); scene.add(hdG); hd.position.set(0,0,0); sau.position.set(0, 0.1, 0); hdG.remove(hd); const bun = new THREE.Mesh(new THREE.CapsuleGeometry(0.042, 0.15, 6, 16), new THREE.MeshToonMaterial({ color: '#E2A55E', gradientMap: ramp })); bun.scale.set(1, 1, 1.25); bun.rotation.z = Math.PI / 2; bun.castShadow = true;
+  sau.geometry = new THREE.CapsuleGeometry(0.026, 0.19, 6, 16); sau.rotation.set(0, 0, Math.PI / 2); sau.position.set(0, 0.035, 0); hdG.add(bun); hdG.add(sau);
+  const mus = new THREE.Mesh(new THREE.TorusGeometry(0.02, 0.006, 6, 24, Math.PI * 5), new THREE.MeshToonMaterial({ color: '#F2C230', gradientMap: ramp })); mus.rotation.x = Math.PI / 2; mus.scale.set(3.6, 1, 1); mus.position.set(0, 0.062, 0); hdG.add(mus); hdG.position.set(-0.25, 0.99, 0.25); hdG.rotation.y = 0.5; window.HDG = hdG;
+  const kc = (await ld('restoran/ketchup.gltf')).scene; toon(kc); fit(kc, 0.22); kc.position.set(0.55, 0.95, 0.1); scene.add(kc);
+  // people: UAL mannequin clones
+  const ual = await ld('animatsiyalar/UAL1_erkak_maneken_120_harakat.glb'); const clips = ual.animations;
+  const C = (n) => clips.find(c => c.name === n);
+  const people = [
+    { id: 'seller', col: '#F2F2F2', pos: [0, 0, -0.75], ry: 0, seq: [['Counter_Idle_Loop', 0, 1.6], ['Counter_Give', 1.6, 3.6], ['Counter_Idle_Loop', 3.6, 99]] },
+    { id: 'c1', col: '#3D6FD9', pos: [0.15, 0, 0.85], ry: Math.PI, seq: [['Idle_Loop', 0, 2.1], ['Interact', 2.1, 3.6], ['Idle_Talking_Loop', 3.6, 99]] },
+    { id: 'c2', col: '#D9412B', pos: [0.35, 0, 1.95], ry: Math.PI - 0.15, seq: [['Idle_LookAround_Loop', 0, 99]] },
+    { id: 'c3', col: '#2E9E6A', pos: [0.6, 0, 3.0], ry: Math.PI - 0.25, seq: [['Idle_Loop', 0, 99]] },
+  ];
+  for (const p of people) {
+    const o = SU.clone(ual.scene); toon(o, p.col); p.o = o; p.hand = o.getObjectByName('hand_r'); p.handL = o.getObjectByName('hand_l'); o.position.set(...p.pos); o.rotation.y = p.ry; scene.add(o);
+    const m = new THREE.AnimationMixer(o); p.m = m; p.a = {};
+    for (const [n] of p.seq) if (!p.a[n]) { const a = m.clipAction(C(n)); a.play(); a.setEffectiveWeight(0); p.a[n] = a; }
+  }
+  window.PEOPLE = people; window.H0 = new THREE.Box3().setFromObject(scene.children.at(-1)).getSize(new THREE.Vector3()).y; ready = true;
+})();
+window.isReady = () => ready;
+const cam = new THREE.PerspectiveCamera(32, W / H, 0.1, 200);
+const sm = (x) => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
+window.DUR = 6;
+window.render = (t) => {
+  for (const p of window.PEOPLE) {
+    for (const n in p.a) p.a[n].setEffectiveWeight(0);
+    for (let i = 0; i < p.seq.length; i++) { const [n, a, b] = p.seq[i]; if (t < a - 0.25 || t > b + 0.25) continue;
+      const w = Math.min(i === 0 ? 1 : sm((t - a + 0.25) / 0.5), sm((b + 0.25 - t) / 0.5)); const ac = p.a[n]; const d = ac.getClip().duration;
+      ac.setEffectiveWeight(Math.max(ac.getEffectiveWeight(), w)); ac.time = n.endsWith('Loop') ? (t + p.pos[2]) % d : Math.min(d - 0.01, Math.max(0, t - a)); }
+    p.m.update(0);
+  }
+  const PP = window.PEOPLE, v = new THREE.Vector3();
+  const G = window.HDG; const T1 = 2.0, T2 = 2.85;
+  if (t < T1) G.position.set(-0.25, 0.99, 0.25);
+  else { const who = t < T2 ? PP[0] : PP[1]; who.o.updateMatrixWorld(true); (t < T2 ? who.hand : who.handL).getWorldPosition(v); G.position.copy(v).add(new THREE.Vector3(0, 0.02, 0)); }
+  const k = t / window.DUR;
+  cam.position.set(5.6 - 1.2 * sm(k), 2.5 - 0.3 * sm(k), 7.2 - 1.6 * sm(k)); cam.lookAt(0.15, 1.0, 1.1);
+  fx.render(scene, cam);
+};
+</script></body></html>
