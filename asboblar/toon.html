@@ -1,0 +1,50 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body style="margin:0">
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { OutlineEffect } from 'three/addons/effects/OutlineEffect.js';
+const S = 480;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setSize(S, S); r.outputColorSpace = THREE.SRGBColorSpace;
+document.body.appendChild(r.domElement);
+const pm = new THREE.PMREMGenerator(r); const env = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+// 3-step toon ramp
+const ramp = new THREE.DataTexture(new Uint8Array([90, 90, 90, 255, 185, 185, 185, 255, 255, 255, 255, 255]), 3, 1);
+ramp.minFilter = ramp.magFilter = THREE.NearestFilter; ramp.needsUpdate = true;
+const INK = new THREE.Color('#4D3314');
+const loader = new GLTFLoader();
+const fx = new OutlineEffect(r, { defaultThickness: 0.016, defaultColor: [0.30, 0.20, 0.08] });
+window.shot = async (url, mode, clip, t) => {
+  const scene = new THREE.Scene(); scene.background = new THREE.Color('#F3EDE3');
+  const g = await loader.loadAsync(url); const root = g.scene; scene.add(root);
+  if (clip && g.animations.length) { const m = new THREE.AnimationMixer(root); const c = g.animations.find(a => a.name.includes(clip)) || g.animations[0]; m.clipAction(c).play(); m.update(t || 0.5); }
+  const meshes = []; root.traverse(o => { if (o.isMesh) meshes.push(o); });
+  if (mode === 'toon') {
+    for (const o of meshes) {
+      const src = o.material; const col = (src.color || new THREE.Color(1, 1, 1)).clone();
+      const tm = new THREE.MeshToonMaterial({ color: col, map: src.map || null, gradientMap: ramp });
+      if (src.vertexColors) tm.vertexColors = true; o.material = tm;
+      tm.userData.outlineParameters = { thickness: 0.016, color: [0.18, 0.12, 0.05], alpha: 1 };
+    }
+    r.toneMapping = THREE.NoToneMapping; scene.environment = null;
+    scene.add(new THREE.AmbientLight('#ffffff', 0.95)); const d = new THREE.DirectionalLight('#fff3e0', 2.2); d.position.set(-2, 4, 3); d.intensity = 1.6; scene.add(d);
+  } else {
+    r.toneMapping = THREE.ACESFilmicToneMapping; scene.environment = env;
+    const d = new THREE.DirectionalLight('#fff4e6', 1.6); d.position.set(3, 5, 4); scene.add(d);
+  }
+  root.updateMatrixWorld(true);
+  const box = new THREE.Box3().setFromObject(root); const sz = box.getSize(new THREE.Vector3()); const c = box.getCenter(new THREE.Vector3());
+  const rad = sz.length() / 2;
+  window.OUTW = rad * 0.012;
+  root.traverse(o => { if (o.material && o.material.side === THREE.BackSide && o.material.userData) {} });
+  const cam = new THREE.PerspectiveCamera(30, 1, rad / 100, rad * 50);
+  const dir = new THREE.Vector3(0.85, 0.45, 1).normalize(); const dd = rad / Math.sin(THREE.MathUtils.degToRad(15)) * 1.05;
+  cam.position.copy(c).addScaledVector(dir, dd); cam.lookAt(c);
+  if (mode === 'toon') fx.render(scene, cam); else r.render(scene, cam);
+  return r.domElement.toDataURL('image/jpeg', 0.92);
+};
+window.ok = true;
+</script></body></html>
