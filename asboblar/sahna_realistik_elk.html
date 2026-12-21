@@ -1,0 +1,122 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { RGBELoader } from 'three/addons/loaders/RGBELoader.js';
+import { GroundedSkybox } from 'three/addons/objects/GroundedSkybox.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+const W = 1080, H = 1920; const P = new URLSearchParams(location.search); const SC = +(P.get('s') || 0.5);
+const w = W * SC, h = H * SC;
+const r = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+r.setPixelRatio(1); r.setSize(w, h); r.outputColorSpace = THREE.SRGBColorSpace;
+r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 0.85;
+r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(r.domElement);
+const scene = new THREE.Scene();
+const SUN = new THREE.Vector3(0.80, 0.14, 0.58).normalize();
+const cam = new THREE.PerspectiveCamera(24, W / H, 0.1, 2000);
+
+let ready = false, mixer, acts = {}, elk;
+const sunL = new THREE.DirectionalLight('#ffd39a', 3.2);
+sunL.position.copy(SUN).multiplyScalar(30); sunL.castShadow = true; sunL.shadow.mapSize.set(4096, 4096);
+Object.assign(sunL.shadow.camera, { left: -6, right: 6, top: 6, bottom: -6, near: 1, far: 80 }); sunL.shadow.bias = -0.0003; sunL.shadow.normalBias = 0.02; sunL.shadow.radius = 3;
+scene.add(sunL);
+
+// grass blades near the animal (blend into HDRI ground)
+const uTime = { value: 0 };
+const blade = new THREE.PlaneGeometry(0.014, 0.16, 1, 4); blade.translate(0, 0.08, 0);
+{ const p = blade.attributes.position; for (let i = 0; i < p.count; i++) { const y = p.getY(i) / 0.16; p.setX(i, p.getX(i) * (1 - y * 0.92)); p.setZ(i, y * y * 0.06); } }
+blade.computeVertexNormals();
+const N = 140000; const gm = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 1.0, metalness: 0, side: THREE.DoubleSide });
+gm.onBeforeCompile = (sh) => { sh.uniforms.uTime = uTime; sh.vertexShader = 'uniform float uTime;\n' + sh.vertexShader.replace('#include <begin_vertex>',
+  `#include <begin_vertex>
+   float hh = position.y/0.16; vec4 wp = instanceMatrix*vec4(0.,0.,0.,1.);
+   transformed.x += sin(uTime*1.4 + wp.x*0.9 + wp.z*0.5)*0.025*hh*hh; transformed.z += cos(uTime*1.1 + wp.x*0.6)*0.015*hh*hh;`); };
+const grass = new THREE.InstancedMesh(blade, gm, N);
+let seed = 11; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const dm = new THREE.Object3D(), col = new THREE.Color();
+for (let i = 0; i < N; i++) {
+  const rr = Math.pow(rnd(), 0.85) * 26, a = rnd() * Math.PI * 2; dm.position.set(Math.cos(a) * rr, 0, Math.sin(a) * rr);
+  dm.rotation.set((rnd() - 0.5) * 0.9, rnd() * Math.PI * 2, (rnd() - 0.5) * 0.9); const s = (0.4 + rnd() * 0.9) * (rr > 14 ? Math.max(0, (26 - rr) / 12) : 1); dm.scale.set(1, Math.max(0.05, s), 1);
+  dm.updateMatrix(); grass.setMatrixAt(i, dm.matrix);
+  col.setHSL(0.17 + rnd() * 0.09, 0.40 + rnd() * 0.25, 0.10 + rnd() * 0.13); grass.setColorAt(i, col);
+}
+grass.receiveShadow = true; grass.castShadow = false; scene.add(grass);
+// shadow catcher on the projected ground
+const sc = new THREE.Mesh(new THREE.PlaneGeometry(30, 30), new THREE.ShadowMaterial({ opacity: 0.45 })); sc.rotation.x = -Math.PI / 2; sc.position.y = 0.002; sc.receiveShadow = true; scene.add(sc);
+
+// pollen / dust motes, backlit
+const PN = 500; const pg = new THREE.BufferGeometry(); const pp = new Float32Array(PN * 3); const ps = new Float32Array(PN);
+for (let i = 0; i < PN; i++) { pp[i * 3] = (rnd() - 0.5) * 10; pp[i * 3 + 1] = rnd() * 3.2; pp[i * 3 + 2] = (rnd() - 0.5) * 10; ps[i] = rnd(); }
+pg.setAttribute('position', new THREE.BufferAttribute(pp, 3)); pg.setAttribute('seed', new THREE.BufferAttribute(ps, 1));
+const pm = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { uTime, sun: { value: SUN }, sc: { value: SC } },
+  vertexShader: `attribute float seed; uniform float uTime, sc; varying float a;
+    void main(){ vec3 p = position; p.y += mod(uTime*0.08*(0.5+seed) , 3.2); p.y = mod(p.y,3.2); p.x += sin(uTime*0.6+seed*30.)*0.15; p.z += cos(uTime*0.5+seed*20.)*0.15;
+      vec4 mv = modelViewMatrix*vec4(p,1.); gl_Position = projectionMatrix*mv; gl_PointSize = (2.0+seed*3.0)*sc*(8.0/-mv.z); a = 0.25+0.5*seed; }`,
+  fragmentShader: `varying float a; void main(){ float d = length(gl_PointCoord-0.5); gl_FragColor = vec4(1.,0.86,0.6, a*smoothstep(0.5,0.0,d)); }` });
+scene.add(new THREE.Points(pg, pm));
+
+new RGBELoader().load('/lib/hdri/spruit_sunrise_4k.hdr', (tex) => {
+  tex.mapping = THREE.EquirectangularReflectionMapping;
+  scene.environment = tex; scene.environmentIntensity = 0.9;
+  const sky = new GroundedSkybox(tex, 2.2, 120); sky.position.y = 2.2 - 0.01; scene.add(sky);
+  new GLTFLoader().load('/lib/realistik/hayvonlar/elk_wildmesh/scene.gltf', (g) => {
+    elk = g.scene; elk.updateMatrixWorld(true);
+    const b = new THREE.Box3().setFromObject(elk); const sz = b.getSize(new THREE.Vector3());
+    elk.scale.multiplyScalar(2.35 / sz.y); elk.updateMatrixWorld(true);
+    mixer = new THREE.AnimationMixer(elk);
+    for (const c of g.animations) { const a = mixer.clipAction(c); a.play(); a.setEffectiveWeight(0); acts[c.name] = a; }
+    acts['Stand_Breathing_01'].setEffectiveWeight(1); mixer.update(0); elk.updateMatrixWorld(true);
+    const b2 = new THREE.Box3().setFromObject(elk); elk.position.y -= b2.min.y; const c = b2.getCenter(new THREE.Vector3()); elk.position.x -= c.x; elk.position.z -= c.z;
+    elk.rotation.y = -0.5;
+    elk.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; o.frustumCulled = false; } });
+    scene.add(elk); window.SZ = [sz.x, sz.y, sz.z]; ready = true;
+  });
+});
+window.isReady = () => ready;
+
+// post: DOF + bloom + grade
+const comp = new EffectComposer(r); comp.setSize(w, h);
+comp.addPass(new RenderPass(scene, cam));
+const bokeh = new BokehPass(scene, cam, { focus: 8.0, aperture: 0.0045, maxblur: 0.014 }); comp.addPass(bokeh);
+const bloom = new UnrealBloomPass(new THREE.Vector2(w, h), 0.35, 0.6, 0.92); comp.addPass(bloom);
+comp.addPass(new OutputPass());
+const grade = new ShaderPass({ uniforms: { tDiffuse: { value: null }, t: { value: 0 } },
+  vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }',
+  fragmentShader: `uniform sampler2D tDiffuse; uniform float t; varying vec2 vUv;
+    float hash(vec2 p){ return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453); }
+    void main(){ vec3 c = texture2D(tDiffuse, vUv).rgb;
+      c = mix(c, c*vec3(1.06,1.0,0.9), 0.6);                        // warm
+      c = (c-0.5)*1.06+0.5;                                           // contrast
+      float l = dot(c, vec3(0.299,0.587,0.114)); c = mix(vec3(l), c, 1.05);
+      vec2 q = vUv-0.5; c *= 1.0 - 0.35*dot(q*vec2(1.0,0.75), q*vec2(1.0,0.75))*2.2; // vignette
+      c += (hash(vUv*1000.0+t)-0.5)*0.025;                          // grain
+      gl_FragColor = vec4(c,1.); }` });
+comp.addPass(grade);
+
+const sm = (x) => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
+window.DUR = 9;
+// timeline: breathing -> lowers head to graze -> keeps grazing
+const TL = [['Stand_Breathing_01', 0, 3.4, 0], ['Stand_Eating_01', 3.0, 99, 0]];
+window.render = (t) => {
+  uTime.value = t; grade.uniforms.t.value = t;
+  for (const k in acts) acts[k].setEffectiveWeight(0);
+  for (const [n, a, b, off] of TL) { if (t < a || t > b) continue; const ww = Math.min(a === 0 ? 1 : sm((t - a) / 0.6), sm((b - t) / 0.6) || (b > 90 ? 1 : 0));
+    const ac = acts[n]; ac.setEffectiveWeight(b > 90 ? sm((t - a) / 0.6) : (a === 0 ? (t > b - 0.6 ? sm((b - t) / 0.6) : 1) : ww)); const d = ac.getClip().duration; ac.time = ((t - a) + off) % d; }
+  mixer.update(0);
+  const k = sm(t / window.DUR);
+  const ang = 2.25 - 0.25 * k, dist = 11.5 - 1.8 * k;           // orbit toward back-light
+  cam.position.set(Math.cos(ang) * dist, 0.75 + 0.05 * k, Math.sin(ang) * dist); cam.lookAt(0, 1.25, 0);
+  bokeh.uniforms.focus.value = cam.position.distanceTo(new THREE.Vector3(0, 1.1, 0));
+  comp.render();
+};
+</script></body></html>

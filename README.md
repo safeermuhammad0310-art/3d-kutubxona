@@ -37,6 +37,10 @@ Har bo'limning rasmli katalogi: `katalog/` papkasida (yashil ▶N belgisi = mode
 - `realistik/` — Poly Haven skan qilingan haqiqiy buyumlar (1k teksturalar). Har model o'z papkasida: `.gltf` + `.bin` + `textures/`.
 - `hdri/` — 2k panoramalar: `scene.environment` (yorug'lik) va fon sifatida. Ro'yxati: `katalog/hdri.jpg`.
 
+## Realistik kino sahna (bug'u darajasi)
+- `realistik/hayvonlar/elk_wildmesh/` — WildMesh 3D, **CC BY 4.0** (videoda muallifni yozish shart: "3D model: WildMesh 3D, CC BY 4.0"), 53 harakat. Material spec-gloss'dan metal-rough'ga o'girilgan (aks holda three.js'da oq chiqadi).
+- `asboblar/sahna_realistik_elk.html` — 4K HDRI (spruit_sunrise) + GroundedSkybox (hayvon HDRI yerida turadi), quyosh yo'nalishi HDRI'dan olingan, 140k o't tolasi (shamolda), changlar, DOF (fokus xiraligi), bloom, iliq rang ishlovi, vinyetka, don. ~1.6 s/kadr.
+
 ## Toon (multfilm) ko'rinish
 - `asboblar/toon.html` + `toonshot.mjs` — modelni MeshToonMaterial + OutlineEffect (qalin jigarrang kontur) bilan render qiladi; oddiy va toon ko'rinishni solishtiradi.
 
