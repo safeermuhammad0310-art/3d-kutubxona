@@ -1,0 +1,3224 @@
+{
+ "buyumlar/Axe.glb": {
+  "anims": 0
+ },
+ "buyumlar/Axe_Small.glb": {
+  "anims": 0
+ },
+ "buyumlar/Backpack.glb": {
+  "anims": 0
+ },
+ "buyumlar/Bandages.glb": {
+  "anims": 0
+ },
+ "buyumlar/Battery_Big.glb": {
+  "anims": 0
+ },
+ "buyumlar/Battery_Small.glb": {
+  "anims": 0
+ },
+ "buyumlar/BearTrap_Closed.glb": {
+  "anims": 0
+ },
+ "buyumlar/BearTrap_Open.glb": {
+  "anims": 0
+ },
+ "buyumlar/Bonfire.glb": {
+  "anims": 0
+ },
+ "buyumlar/Bonfire_Fire.glb": {
+  "anims": 0
+ },
+ "buyumlar/Can_Broken.glb": {
+  "anims": 0
+ },
+ "buyumlar/Can_Closed.glb": {
+  "anims": 0
+ },
+ "buyumlar/Can_Open.glb": {
+  "anims": 0
+ },
+ "buyumlar/Can_Red.glb": {
+  "anims": 0
+ },
+ "buyumlar/Compass_Closed.glb": {
+  "anims": 0
+ },
+ "buyumlar/Compass_Open.glb": {
+  "anims": 0
+ },
+ "buyumlar/FirstAidKit.glb": {
+  "anims": 0
+ },
+ "buyumlar/FirstAidKit_Hard.glb": {
+  "anims": 0
+ },
+ "buyumlar/FlareGun.glb": {
+  "anims": 0
+ },
+ "buyumlar/GasCan.glb": {
+  "anims": 0
+ },
+ "buyumlar/Knife.glb": {
+  "anims": 0
+ },
+ "buyumlar/Match.glb": {
+  "anims": 0
+ },
+ "buyumlar/Match_Burnt.glb": {
+  "anims": 0
+ },
+ "buyumlar/Match_Fire.glb": {
+  "anims": 0
+ },
+ "buyumlar/Matchbox.glb": {
+  "anims": 0
+ },
+ "buyumlar/Pan.glb": {
+  "anims": 0
+ },
+ "buyumlar/Pan_Small.glb": {
+  "anims": 0
+ },
+ "buyumlar/Phone.glb": {
+  "anims": 0
+ },
+ "buyumlar/Pistol_1.glb": {
+  "anims": 0
+ },
+ "buyumlar/Pistol_2.glb": {
+  "anims": 0
+ },
+ "buyumlar/Pot.glb": {
+  "anims": 0
+ },
+ "buyumlar/Pot_Small.glb": {
+  "anims": 0
+ },
+ "buyumlar/PropaneTank.glb": {
+  "anims": 0
+ },
+ "buyumlar/Radio.glb": {
+  "anims": 0
+ },
+ "buyumlar/Raft.glb": {
+  "anims": 0
+ },
+ "buyumlar/Raft_Paddle.glb": {
+  "anims": 0
+ },
+ "buyumlar/Revolver_1.glb": {
+  "anims": 0
+ },
+ "buyumlar/Revolver_2.glb": {
+  "anims": 0
+ },
+ "buyumlar/Revolver_3.glb": {
+  "anims": 0
+ },
+ "buyumlar/Shotgun_1.glb": {
+  "anims": 0
+ },
+ "buyumlar/Shotgun_2.glb": {
+  "anims": 0
+ },
+ "buyumlar/Shotgun_SawedOff.glb": {
+  "anims": 0
+ },
+ "buyumlar/Shotgun_ShortStock.glb": {
+  "anims": 0
+ },
+ "buyumlar/Shovel.glb": {
+  "anims": 0
+ },
+ "buyumlar/Tent.glb": {
+  "anims": 0
+ },
+ "buyumlar/Torch.glb": {
+  "anims": 0
+ },
+ "buyumlar/Trashcan.glb": {
+  "anims": 0
+ },
+ "buyumlar/WaterBottle_1.glb": {
+  "anims": 0
+ },
+ "buyumlar/WaterBottle_2.glb": {
+  "anims": 0
+ },
+ "buyumlar/WaterBottle_3.glb": {
+  "anims": 0
+ },
+ "buyumlar/WoodLog.glb": {
+  "anims": 0
+ },
+ "buyumlar/WoodenTorch.glb": {
+  "anims": 0
+ },
+ "buyumlar/WoodenTorch_Fire.glb": {
+  "anims": 0
+ },
+ "hayvonlar/Alpaca.glb": {
+  "anims": 13
+ },
+ "hayvonlar/Bull.glb": {
+  "anims": 12
+ },
+ "hayvonlar/Cow.glb": {
+  "anims": 12
+ },
+ "hayvonlar/Deer.glb": {
+  "anims": 13
+ },
+ "hayvonlar/Donkey.glb": {
+  "anims": 13
+ },
+ "hayvonlar/Fox.glb": {
+  "anims": 12
+ },
+ "hayvonlar/Horse.glb": {
+  "anims": 13
+ },
+ "hayvonlar/Horse_White.glb": {
+  "anims": 13
+ },
+ "hayvonlar/Husky.glb": {
+  "anims": 12
+ },
+ "hayvonlar/ShibaInu.glb": {
+  "anims": 12
+ },
+ "hayvonlar/Stag.glb": {
+  "anims": 13
+ },
+ "hayvonlar/Wolf.glb": {
+  "anims": 12
+ },
+ "mashinalar/Cop.glb": {
+  "anims": 0
+ },
+ "mashinalar/NormalCar1.glb": {
+  "anims": 0
+ },
+ "mashinalar/NormalCar2.glb": {
+  "anims": 0
+ },
+ "mashinalar/SUV.glb": {
+  "anims": 0
+ },
+ "mashinalar/SportsCar.glb": {
+  "anims": 0
+ },
+ "mashinalar/SportsCar2.glb": {
+  "anims": 0
+ },
+ "mashinalar/Taxi.glb": {
+  "anims": 0
+ },
+ "odamlar/ayollar/Adventurer.glb": {
+  "anims": 0
+ },
+ "odamlar/ayollar/Casual.glb": {
+  "anims": 0
+ },
+ "odamlar/ayollar/Formal.glb": {
+  "anims": 0
+ },
+ "odamlar/ayollar/Medieval.glb": {
+  "anims": 0
+ },
+ "odamlar/ayollar/Punk.glb": {
+  "anims": 0
+ },
+ "odamlar/ayollar/SciFi.glb": {
+  "anims": 0
+ },
+ "odamlar/ayollar/Soldier.glb": {
+  "anims": 0
+ },
+ "odamlar/ayollar/Suit.glb": {
+  "anims": 0
+ },
+ "odamlar/ayollar/Witch.glb": {
+  "anims": 0
+ },
+ "odamlar/ayollar/Worker.glb": {
+  "anims": 0
+ },
+ "odamlar/erkaklar/Adventurer.glb": {
+  "anims": 0
+ },
+ "odamlar/erkaklar/Beach.glb": {
+  "anims": 0
+ },
+ "odamlar/erkaklar/Casual.glb": {
+  "anims": 0
+ },
+ "odamlar/erkaklar/Casual2.glb": {
+  "anims": 0
+ },
+ "odamlar/erkaklar/Farmer.glb": {
+  "anims": 0
+ },
+ "odamlar/erkaklar/King.glb": {
+  "anims": 0
+ },
+ "odamlar/erkaklar/Punk.glb": {
+  "anims": 0
+ },
+ "odamlar/erkaklar/Spacesuit.glb": {
+  "anims": 0
+ },
+ "odamlar/erkaklar/Suit.glb": {
+  "anims": 0
+ },
+ "odamlar/erkaklar/Swat.glb": {
+  "anims": 0
+ },
+ "odamlar/erkaklar/Worker.glb": {
+  "anims": 0
+ },
+ "odamlar/manekenlar/Mannequin_F.glb": {
+  "anims": 0
+ },
+ "ovqat/Apple.glb": {
+  "anims": 0
+ },
+ "ovqat/AppleGreen.glb": {
+  "anims": 0
+ },
+ "ovqat/Avocado.glb": {
+  "anims": 0
+ },
+ "ovqat/AvocadoEmpty.glb": {
+  "anims": 0
+ },
+ "ovqat/BaconBurned.glb": {
+  "anims": 0
+ },
+ "ovqat/BaconCooked.glb": {
+  "anims": 0
+ },
+ "ovqat/BaconUncooked.glb": {
+  "anims": 0
+ },
+ "ovqat/Banana.glb": {
+  "anims": 0
+ },
+ "ovqat/Bottle1.glb": {
+  "anims": 0
+ },
+ "ovqat/Bottle2.glb": {
+  "anims": 0
+ },
+ "ovqat/Bread.glb": {
+  "anims": 0
+ },
+ "ovqat/BreadSlice.glb": {
+  "anims": 0
+ },
+ "ovqat/Broccoli.glb": {
+  "anims": 0
+ },
+ "ovqat/Burger.glb": {
+  "anims": 0
+ },
+ "ovqat/BurgerBread.glb": {
+  "anims": 0
+ },
+ "ovqat/BurgerLarge.glb": {
+  "anims": 0
+ },
+ "ovqat/BurgerPattyBurned.glb": {
+  "anims": 0
+ },
+ "ovqat/BurgerPattyCooked.glb": {
+  "anims": 0
+ },
+ "ovqat/BurgerPattyRaw.glb": {
+  "anims": 0
+ },
+ "ovqat/Cake.glb": {
+  "anims": 0
+ },
+ "ovqat/Carrot.glb": {
+  "anims": 0
+ },
+ "ovqat/CheeseSingles.glb": {
+  "anims": 0
+ },
+ "ovqat/Cheeseburger.glb": {
+  "anims": 0
+ },
+ "ovqat/ChickenLeg.glb": {
+  "anims": 0
+ },
+ "ovqat/ChocolateBar.glb": {
+  "anims": 0
+ },
+ "ovqat/Chopsticks.glb": {
+  "anims": 0
+ },
+ "ovqat/Coconut.glb": {
+  "anims": 0
+ },
+ "ovqat/CoconutHalf.glb": {
+  "anims": 0
+ },
+ "ovqat/Cookie.glb": {
+  "anims": 0
+ },
+ "ovqat/CookingPot.glb": {
+  "anims": 0
+ },
+ "ovqat/CookingPot2.glb": {
+  "anims": 0
+ },
+ "ovqat/CookingPot2Soup.glb": {
+  "anims": 0
+ },
+ "ovqat/CookingPotSoup.glb": {
+  "anims": 0
+ },
+ "ovqat/Corndog.glb": {
+  "anims": 0
+ },
+ "ovqat/Croissant.glb": {
+  "anims": 0
+ },
+ "ovqat/Cupcake.glb": {
+  "anims": 0
+ },
+ "ovqat/CupcakeCherry.glb": {
+  "anims": 0
+ },
+ "ovqat/CupcakeCherry2.glb": {
+  "anims": 0
+ },
+ "ovqat/Donut.glb": {
+  "anims": 0
+ },
+ "ovqat/Donut1.glb": {
+  "anims": 0
+ },
+ "ovqat/Donut2.glb": {
+  "anims": 0
+ },
+ "ovqat/Donut3.glb": {
+  "anims": 0
+ },
+ "ovqat/Donut4.glb": {
+  "anims": 0
+ },
+ "ovqat/DoubleCheeseburger.glb": {
+  "anims": 0
+ },
+ "ovqat/EggBurned.glb": {
+  "anims": 0
+ },
+ "ovqat/EggFried.glb": {
+  "anims": 0
+ },
+ "ovqat/EggWhole.glb": {
+  "anims": 0
+ },
+ "ovqat/EggWholeWhite.glb": {
+  "anims": 0
+ },
+ "ovqat/Eggplant.glb": {
+  "anims": 0
+ },
+ "ovqat/Fish.glb": {
+  "anims": 0
+ },
+ "ovqat/FishBone.glb": {
+  "anims": 0
+ },
+ "ovqat/Fork.glb": {
+  "anims": 0
+ },
+ "ovqat/Fries.glb": {
+  "anims": 0
+ },
+ "ovqat/FryingPan.glb": {
+  "anims": 0
+ },
+ "ovqat/Hotdog.glb": {
+  "anims": 0
+ },
+ "ovqat/HotdogBun.glb": {
+  "anims": 0
+ },
+ "ovqat/IceCreamCone.glb": {
+  "anims": 0
+ },
+ "ovqat/IceCreamCone2.glb": {
+  "anims": 0
+ },
+ "ovqat/IceCream_1.glb": {
+  "anims": 0
+ },
+ "ovqat/IceCream_2.glb": {
+  "anims": 0
+ },
+ "ovqat/IceCream_3.glb": {
+  "anims": 0
+ },
+ "ovqat/IceCream_4.glb": {
+  "anims": 0
+ },
+ "ovqat/Icecream.glb": {
+  "anims": 0
+ },
+ "ovqat/Icecream2.glb": {
+  "anims": 0
+ },
+ "ovqat/Icecream3.glb": {
+  "anims": 0
+ },
+ "ovqat/JarLarge.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Burger.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Cake.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Cookie.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Cupcake.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_CupcakeCherry.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_CupcakeCherry2.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Donut.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Donut2.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Hotdog.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Icecream.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Icecream2.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Icecream3.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Milkshake.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Pizza.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_Soda.glb": {
+  "anims": 0
+ },
+ "ovqat/Junk_SodaCan.glb": {
+  "anims": 0
+ },
+ "ovqat/KetchupBottle.glb": {
+  "anims": 0
+ },
+ "ovqat/KetchupMustard.glb": {
+  "anims": 0
+ },
+ "ovqat/Knife.glb": {
+  "anims": 0
+ },
+ "ovqat/Lettuce.glb": {
+  "anims": 0
+ },
+ "ovqat/LettuceWhole.glb": {
+  "anims": 0
+ },
+ "ovqat/MayoBottle.glb": {
+  "anims": 0
+ },
+ "ovqat/Milkshake.glb": {
+  "anims": 0
+ },
+ "ovqat/Mushroom.glb": {
+  "anims": 0
+ },
+ "ovqat/MushroomSliced.glb": {
+  "anims": 0
+ },
+ "ovqat/MustardBottle.glb": {
+  "anims": 0
+ },
+ "ovqat/Orange.glb": {
+  "anims": 0
+ },
+ "ovqat/Pancake.glb": {
+  "anims": 0
+ },
+ "ovqat/PancakesStack.glb": {
+  "anims": 0
+ },
+ "ovqat/PeanutButter.glb": {
+  "anims": 0
+ },
+ "ovqat/PeanutButter_2.glb": {
+  "anims": 0
+ },
+ "ovqat/PepperGreen.glb": {
+  "anims": 0
+ },
+ "ovqat/PepperRed.glb": {
+  "anims": 0
+ },
+ "ovqat/Pizza.glb": {
+  "anims": 0
+ },
+ "ovqat/PizzaBurned.glb": {
+  "anims": 0
+ },
+ "ovqat/PizzaSlice.glb": {
+  "anims": 0
+ },
+ "ovqat/Plate.glb": {
+  "anims": 0
+ },
+ "ovqat/Plate2.glb": {
+  "anims": 0
+ },
+ "ovqat/PlateSquare.glb": {
+  "anims": 0
+ },
+ "ovqat/PopsicleChocolate.glb": {
+  "anims": 0
+ },
+ "ovqat/PopsicleMultiple.glb": {
+  "anims": 0
+ },
+ "ovqat/PopsicleStrawberry.glb": {
+  "anims": 0
+ },
+ "ovqat/Pumpkin.glb": {
+  "anims": 0
+ },
+ "ovqat/SashimiSalmon.glb": {
+  "anims": 0
+ },
+ "ovqat/SashimiSalmon2.glb": {
+  "anims": 0
+ },
+ "ovqat/SausageCooked.glb": {
+  "anims": 0
+ },
+ "ovqat/SausageRaw.glb": {
+  "anims": 0
+ },
+ "ovqat/Soda.glb": {
+  "anims": 0
+ },
+ "ovqat/SodaCan.glb": {
+  "anims": 0
+ },
+ "ovqat/SoySauce.glb": {
+  "anims": 0
+ },
+ "ovqat/Spoon.glb": {
+  "anims": 0
+ },
+ "ovqat/Steak.glb": {
+  "anims": 0
+ },
+ "ovqat/SteakBurned.glb": {
+  "anims": 0
+ },
+ "ovqat/SushiNigiri1.glb": {
+  "anims": 0
+ },
+ "ovqat/SushiNigiri2.glb": {
+  "anims": 0
+ },
+ "ovqat/SushiNigiriOctopus.glb": {
+  "anims": 0
+ },
+ "ovqat/SushiRoll1.glb": {
+  "anims": 0
+ },
+ "ovqat/SushiRoll2.glb": {
+  "anims": 0
+ },
+ "ovqat/Tentacle.glb": {
+  "anims": 0
+ },
+ "ovqat/Tomato.glb": {
+  "anims": 0
+ },
+ "ovqat/TomatoSlice.glb": {
+  "anims": 0
+ },
+ "ovqat/Turnip.glb": {
+  "anims": 0
+ },
+ "ovqat/Waffle.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/Barn.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/BigBarn.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/ChickenCoop.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/Fence.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/Fence2.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/OpenBarn.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/Silo.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/SiloHouse.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/SmallBarn.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/TowerWindmill.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/WaterTower.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/Well.glb": {
+  "anims": 0
+ },
+ "qishloq/binolar/Windmill.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Apple_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Apple_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Apple_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Apple_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Apple_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Apple_Harvested.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Bamboo_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Bamboo_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Bamboo_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Bamboo_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Bamboo_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Beet_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Beet_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Beet_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Beet_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Beet_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/BushBerries_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/BushBerries_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/BushBerries_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/BushBerries_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/BushBerries_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/BushBerries_Harvested.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Cactus_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Cactus_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Cactus_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Cactus_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Cactus_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Cactus_Harvested.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Carrot_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Carrot_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Carrot_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Carrot_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Carrot_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Coconut_Half.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Corn_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Corn_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Corn_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Corn_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Corn_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Corn_Harvested.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Flower_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Flower_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Flower_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Flower_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Flowers_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Flowers_Harvested.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Grass_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Grass_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Grass_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Grass_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Lettuce_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Lettuce_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Lettuce_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Lettuce_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Lettuce_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Lettuce_Harvested.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Mushroom_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Mushroom_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Mushroom_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Mushroom_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Mushroom_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Mushroom_Harvested.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Orange_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Orange_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Orange_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Orange_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Orange_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Orange_Harvested.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/PalmTree_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/PalmTree_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/PalmTree_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/PalmTree_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/PalmTree_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/PalmTree_Harvested.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Pumpkin_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Pumpkin_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Pumpkin_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Pumpkin_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Pumpkin_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Pumpkin_Harvested.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Rice_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Rice_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Rice_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Rice_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Rice_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Tomato_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Tomato_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Tomato_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Tomato_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Tomato_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Tomato_Harvested.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Watermelon_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Watermelon_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Watermelon_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Watermelon_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Watermelon_Crop.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Watermelon_Harvested.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Wheat_1.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Wheat_2.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Wheat_3.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Wheat_4.glb": {
+  "anims": 0
+ },
+ "qishloq/ekinlar/Wheat_Crop.glb": {
+  "anims": 0
+ },
+ "restoran/bowl.gltf": {
+  "anims": 0
+ },
+ "restoran/bowl_dirty.gltf": {
+  "anims": 0
+ },
+ "restoran/bowl_small.gltf": {
+  "anims": 0
+ },
+ "restoran/chair_A.gltf": {
+  "anims": 0
+ },
+ "restoran/chair_B.gltf": {
+  "anims": 0
+ },
+ "restoran/chair_stool.gltf": {
+  "anims": 0
+ },
+ "restoran/crate.gltf": {
+  "anims": 0
+ },
+ "restoran/crate_buns.gltf": {
+  "anims": 0
+ },
+ "restoran/crate_carrots.gltf": {
+  "anims": 0
+ },
+ "restoran/crate_cheese.gltf": {
+  "anims": 0
+ },
+ "restoran/crate_ham.gltf": {
+  "anims": 0
+ },
+ "restoran/crate_lettuce.gltf": {
+  "anims": 0
+ },
+ "restoran/crate_lid.gltf": {
+  "anims": 0
+ },
+ "restoran/crate_onions.gltf": {
+  "anims": 0
+ },
+ "restoran/crate_potatoes.gltf": {
+  "anims": 0
+ },
+ "restoran/crate_steak.gltf": {
+  "anims": 0
+ },
+ "restoran/crate_tomatoes.gltf": {
+  "anims": 0
+ },
+ "restoran/cuttingboard.gltf": {
+  "anims": 0
+ },
+ "restoran/dishrack.gltf": {
+  "anims": 0
+ },
+ "restoran/dishrack_plates.gltf": {
+  "anims": 0
+ },
+ "restoran/door_A.gltf": {
+  "anims": 0
+ },
+ "restoran/door_B.gltf": {
+  "anims": 0
+ },
+ "restoran/extractorhood.gltf": {
+  "anims": 0
+ },
+ "restoran/floor_kitchen.gltf": {
+  "anims": 0
+ },
+ "restoran/floor_kitchen_small.gltf": {
+  "anims": 0
+ },
+ "restoran/food_burger.gltf": {
+  "anims": 0
+ },
+ "restoran/food_dinner.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_bun.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_bun_bottom.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_bun_top.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_burger_cooked.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_burger_trash.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_burger_uncooked.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_carrot.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_carrot_chopped.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_carrot_pieces.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_cheese.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_cheese_chopped.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_cheese_slice.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_ham.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_ham_cooked.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_ham_trash.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_lettuce.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_lettuce_chopped.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_lettuce_slice.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_onion.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_onion_chopped.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_onion_rings.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_potato.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_potato_chopped.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_potato_mashed.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_steak.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_steak_pieces.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_tomato.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_tomato_slice.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_tomato_slices.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_vegetableburger_cooked.gltf": {
+  "anims": 0
+ },
+ "restoran/food_ingredient_vegetableburger_uncooked.gltf": {
+  "anims": 0
+ },
+ "restoran/food_stew.gltf": {
+  "anims": 0
+ },
+ "restoran/food_vegetableburger.gltf": {
+  "anims": 0
+ },
+ "restoran/fridge_A.gltf": {
+  "anims": 0
+ },
+ "restoran/fridge_A_decorated.gltf": {
+  "anims": 0
+ },
+ "restoran/fridge_B.gltf": {
+  "anims": 0
+ },
+ "restoran/jar_A_large.gltf": {
+  "anims": 0
+ },
+ "restoran/jar_A_medium.gltf": {
+  "anims": 0
+ },
+ "restoran/jar_A_small.gltf": {
+  "anims": 0
+ },
+ "restoran/jar_B_large.gltf": {
+  "anims": 0
+ },
+ "restoran/jar_B_medium.gltf": {
+  "anims": 0
+ },
+ "restoran/jar_B_small.gltf": {
+  "anims": 0
+ },
+ "restoran/jar_C_large.gltf": {
+  "anims": 0
+ },
+ "restoran/jar_C_medium.gltf": {
+  "anims": 0
+ },
+ "restoran/jar_C_small.gltf": {
+  "anims": 0
+ },
+ "restoran/jar_D_large.gltf": {
+  "anims": 0
+ },
+ "restoran/jar_D_medium.gltf": {
+  "anims": 0
+ },
+ "restoran/jar_D_small.gltf": {
+  "anims": 0
+ },
+ "restoran/ketchup.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencabinet.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencabinet_corner.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencabinet_corner_half.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencabinet_half.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencounter_innercorner.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencounter_innercorner_backsplash.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencounter_outercorner.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencounter_outercorner_backsplash.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencounter_sink.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencounter_sink_backsplash.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencounter_straight_A.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencounter_straight_A_backsplash.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencounter_straight_A_decorated.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencounter_straight_B.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencounter_straight_B_backsplash.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchencounter_straight_decorated.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchentable_A.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchentable_A_large.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchentable_A_large_decorated.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchentable_B.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchentable_B_large.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchentable_sink.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchentable_sink_large.gltf": {
+  "anims": 0
+ },
+ "restoran/kitchentable_sink_large_decorated.gltf": {
+  "anims": 0
+ },
+ "restoran/knife.gltf": {
+  "anims": 0
+ },
+ "restoran/lid_A.gltf": {
+  "anims": 0
+ },
+ "restoran/lid_B.gltf": {
+  "anims": 0
+ },
+ "restoran/lid_large.gltf": {
+  "anims": 0
+ },
+ "restoran/menu.gltf": {
+  "anims": 0
+ },
+ "restoran/mustard.gltf": {
+  "anims": 0
+ },
+ "restoran/oven.gltf": {
+  "anims": 0
+ },
+ "restoran/pan_006.gltf": {
+  "anims": 0
+ },
+ "restoran/pan_A.gltf": {
+  "anims": 0
+ },
+ "restoran/pan_B.gltf": {
+  "anims": 0
+ },
+ "restoran/papertowel.gltf": {
+  "anims": 0
+ },
+ "restoran/pillar_A.gltf": {
+  "anims": 0
+ },
+ "restoran/pillar_B.gltf": {
+  "anims": 0
+ },
+ "restoran/plate.gltf": {
+  "anims": 0
+ },
+ "restoran/plate_dirty.gltf": {
+  "anims": 0
+ },
+ "restoran/plate_small.gltf": {
+  "anims": 0
+ },
+ "restoran/pot_A.gltf": {
+  "anims": 0
+ },
+ "restoran/pot_A_stew.gltf": {
+  "anims": 0
+ },
+ "restoran/pot_B.gltf": {
+  "anims": 0
+ },
+ "restoran/pot_B_stew.gltf": {
+  "anims": 0
+ },
+ "restoran/pot_large.gltf": {
+  "anims": 0
+ },
+ "restoran/shelf_papertowel.gltf": {
+  "anims": 0
+ },
+ "restoran/shelf_papertowel_decorated.gltf": {
+  "anims": 0
+ },
+ "restoran/stew_bowl.gltf": {
+  "anims": 0
+ },
+ "restoran/stew_pot.gltf": {
+  "anims": 0
+ },
+ "restoran/stove_multi.gltf": {
+  "anims": 0
+ },
+ "restoran/stove_multi_countertop.gltf": {
+  "anims": 0
+ },
+ "restoran/stove_multi_decorated.gltf": {
+  "anims": 0
+ },
+ "restoran/stove_single.gltf": {
+  "anims": 0
+ },
+ "restoran/stove_single_countertop.gltf": {
+  "anims": 0
+ },
+ "restoran/table_round_A.gltf": {
+  "anims": 0
+ },
+ "restoran/table_round_A_decorated.gltf": {
+  "anims": 0
+ },
+ "restoran/table_round_A_small.gltf": {
+  "anims": 0
+ },
+ "restoran/table_round_A_small_decorated.gltf": {
+  "anims": 0
+ },
+ "restoran/table_round_B.gltf": {
+  "anims": 0
+ },
+ "restoran/towelrail.gltf": {
+  "anims": 0
+ },
+ "restoran/wall.gltf": {
+  "anims": 0
+ },
+ "restoran/wall_decorated.gltf": {
+  "anims": 0
+ },
+ "restoran/wall_doorway.gltf": {
+  "anims": 0
+ },
+ "restoran/wall_half.gltf": {
+  "anims": 0
+ },
+ "restoran/wall_orderwindow.gltf": {
+  "anims": 0
+ },
+ "restoran/wall_orderwindow_decorated.gltf": {
+  "anims": 0
+ },
+ "restoran/wall_window_closed.gltf": {
+  "anims": 0
+ },
+ "restoran/wall_window_open.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_90Angle_L.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_90Angle_R.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_BottomTrim.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Column_RedBricks.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Column_Small.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Column_TrimBricks.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_CornerColumn_Bottom.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_CornerColumn_Cap.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_CornerColumn_CapShort.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_CornerColumn_Center.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_CornerColumn_Center_Half.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_CornerColumn_Top.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Corner_Plain.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_HalfColumn_Bottom.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_HalfColumn_Center.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_HalfColumn_Top.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_HalfTrim.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Inset.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Inset_Window.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Inset_Window_Curved.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Inset_Window_Curved_Small.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_InteriorWall_1.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_InteriorWall_3.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_InteriorWall_4.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Ornament_Horizontal.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Plain_1.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Plain_3.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Plain_3_noWear.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Plain_4.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_RedWhite_DoubleWindow.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_TopTrim.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_TopTrim_90Angle_L.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_TopTrim_90Angle_R.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_TopTrim_Corner.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Window_CurvedDouble.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Window_Square_Single.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Window_Trim.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Brick_Window_Trim_Single.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Building_Large_2.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Building_Medium_2_001.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Building_Small_1.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Brick_90Angle_L.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Brick_90Angle_R.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Brick_Center.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Brick_L.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Brick_R.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Metal_90Angle_L.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Metal_90Angle_R.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Metal_Center.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Metal_L.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Metal_R.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Trim_90Angle_L.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Trim_90Angle_R.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Trim_Center.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Trim_L.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Cornice_Trim_R.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_ArrowForwardLeft.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_ArrowForwardRight.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_ArrowStraight.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_ArrowTurnLeft.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_ArrowTurnRight.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_Bikelane.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_BrokenLine_Straight.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_Crosswalk.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_Crosswalk_Wide.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_Curve_2Lane_Stripe.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_Curve_4LaneShort.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_Curve_4LaneShort_DoubleYellow.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_Curve_4LaneShort_Stripe.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_DoubleYellow_Straight.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_Only.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_Slow.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Decal_Stop.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/DoorFrame_Metal_Single.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/DoorFrame_Trim.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/DoorFrame_Wooden.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Door_1.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Door_2.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Door_3.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Entrance_Concrete_2x1.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Entrance_Concrete_2x2.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Floor_2x2.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Floor_4x4.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Floor_Inset.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_Column_Bottom.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_Column_Center.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_Column_Small_Bottom.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_Column_Small_Center.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_Column_Small_Top.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_Column_Top.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_FirstFloor_Wall.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_FirstFloor_Wall_1.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_FirstFloor_Window.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_FullWindow.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_Plain_1.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_Plain_3.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_Window.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Metal_Window_Half.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Prop_ACUnit.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Prop_Bollard.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Prop_Drain.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Prop_ManholeCover.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Prop_Planter_Single.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_2x2.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_2x2_90Angle_Center.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_2x2_90Angle_L.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_2x2_90Angle_R.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_4x4.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_SlateCornice_Center.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_SlateCornice_Corner.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_SlateCornice_InnerCorner.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_SlateCornice_Window_1.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_Slate_Center.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_Slate_Corner.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_Slate_InnerCorner.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Roof_Slate_Window_1.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Sidewalk_Corner_Flat_3m.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Sidewalk_Corner_Flat_3m_Stripe.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Sidewalk_Corner_Round_3m.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Sidewalk_Corner_Round_3m_Stripe.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Sidewalk_NoCurb_3m.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Sidewalk_Planter.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Sidewalk_Straight_3m.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Sidewalk_Straight_3m_Stripe.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Stairs_Entrance_Concrete.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Stairs_Rails_Metal.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Stairs_Rails_Metal_Straight_1.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Stairs_Rails_Metal_Straight_2.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_2Lane.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_2Lane_noSidewalk.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_4Lane.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_4Lane_noSidewalk.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_4WayIntersection.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_Asphalt_6x6.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_Asphalt_9x9.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_Asphalt_Curve_2Lane.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_Asphalt_Curve_4Lane_Short.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_Curve_2Lane.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_Curve_2Lane_Curb.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_Curve_4LaneShort.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_Curve_4Lane_Short_Curb.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Street_TIntersection.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Trim_90Angle_TopCover.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Trim_Column_Bottom.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Trim_Column_Center.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Trim_Column_Top.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Trim_Corner.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Trim_FirstFloor_Wall.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Trim_FirstFloor_Window_001.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Trim_FirstFloor_Window_Columns.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Trim_Plain_3.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Trim_Wall_Guard.gltf": {
+  "anims": 0
+ },
+ "shahar/bino-bloklari/Trim_Window.gltf": {
+  "anims": 0
+ },
+ "shahar/binolar/1Story_GableRoof_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/1Story_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/1Story_RoundRoof_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/1Story_Sign_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_2_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_Balcony_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_Center_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_Columns_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_Double_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_GableRoof_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_RoundRoof_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_Sidehouse_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_Sign_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_Slim_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_Stairs_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_Wide_2Doors_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/2Story_Wide_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/3Story_Balcony_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/3Story_Slim_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/3Story_Small_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/4Story_Center_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/4Story_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/4Story_Wide_2Doors_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/4Story_Wide_2Doors_Roof_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/6Story_Stack_Mat.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/Building1_Large.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/Building1_Small.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/Building2_Large.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/Building2_Small.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/Building3_Big.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/Building3_Small.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/Building4.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/House1.glb": {
+  "anims": 0
+ },
+ "shahar/binolar/House2.glb": {
+  "anims": 0
+ },
+ "shahar/kaykit/base.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/bench.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/box_A.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/box_B.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_A.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_A_withoutBase.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_B.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_B_withoutBase.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_C.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_C_withoutBase.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_D.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_D_withoutBase.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_E.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_E_withoutBase.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_F.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_F_withoutBase.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_G.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_G_withoutBase.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_H.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/building_H_withoutBase.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/bush.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/car_hatchback.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/car_police.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/car_sedan.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/car_stationwagon.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/car_taxi.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/dumpster.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/firehydrant.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/road_corner.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/road_corner_curved.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/road_junction.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/road_straight.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/road_straight_crossing.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/road_tsplit.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/streetlight.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/trafficlight_A.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/trafficlight_B.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/trafficlight_C.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/trash_A.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/trash_B.gltf": {
+  "anims": 0
+ },
+ "shahar/kaykit/watertower.gltf": {
+  "anims": 0
+ },
+ "shahar/kocha/Sign_NoParking.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Sign_Stop.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Sign_Triangle.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_3Way.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_3Way_2.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_4Way.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_4Way_2.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_Bridge.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_Bridge_Ramp.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_Bridge_Underpass.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_Bridge_Water.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_Bridge_WaterRamp.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_Curve.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_Deadend.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_Elevated.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_Elevated_Ramp.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_Empty.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_Empty_Water.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Street_Straight.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Streetlight_Double.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Streetlight_Single.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Streetlight_Triple.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/Streets_all.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/TrafficLight.glb": {
+  "anims": 0
+ },
+ "shahar/kocha/TrafficLight_2.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_1.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_2.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_3.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_4.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_5.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Autumn_1.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Autumn_2.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Autumn_3.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Autumn_4.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Autumn_5.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Dead_1.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Dead_2.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Dead_3.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Dead_4.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Dead_5.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Dead_Snow_1.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Dead_Snow_2.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Dead_Snow_3.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Dead_Snow_4.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Dead_Snow_5.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Snow_1.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Snow_2.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Snow_3.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Snow_4.glb": {
+  "anims": 0
+ },
+ "tabiat/BirchTree_Snow_5.glb": {
+  "anims": 0
+ },
+ "tabiat/BushBerries_1.glb": {
+  "anims": 0
+ },
+ "tabiat/BushBerries_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Bush_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Bush_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Bush_Snow_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Bush_Snow_2.glb": {
+  "anims": 0
+ },
+ "tabiat/CactusFlower_1.glb": {
+  "anims": 0
+ },
+ "tabiat/CactusFlowers_2.glb": {
+  "anims": 0
+ },
+ "tabiat/CactusFlowers_3.glb": {
+  "anims": 0
+ },
+ "tabiat/CactusFlowers_4.glb": {
+  "anims": 0
+ },
+ "tabiat/CactusFlowers_5.glb": {
+  "anims": 0
+ },
+ "tabiat/Cactus_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Cactus_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Cactus_3.glb": {
+  "anims": 0
+ },
+ "tabiat/Cactus_4.glb": {
+  "anims": 0
+ },
+ "tabiat/Cactus_5.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_1.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_2.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_3.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_4.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_5.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Autumn_1.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Autumn_2.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Autumn_3.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Autumn_4.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Autumn_5.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Dead_1.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Dead_2.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Dead_3.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Dead_4.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Dead_5.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Dead_Snow_1.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Dead_Snow_2.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Dead_Snow_3.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Dead_Snow_4.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Dead_Snow_5.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Snow_1.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Snow_2.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Snow_3.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Snow_4.glb": {
+  "anims": 0
+ },
+ "tabiat/CommonTree_Snow_5.glb": {
+  "anims": 0
+ },
+ "tabiat/Corn_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Corn_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Flowers.glb": {
+  "anims": 0
+ },
+ "tabiat/Grass.glb": {
+  "anims": 0
+ },
+ "tabiat/Grass_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Grass_Short.glb": {
+  "anims": 0
+ },
+ "tabiat/Lilypad.glb": {
+  "anims": 0
+ },
+ "tabiat/PalmTree_1.glb": {
+  "anims": 0
+ },
+ "tabiat/PalmTree_2.glb": {
+  "anims": 0
+ },
+ "tabiat/PalmTree_3.glb": {
+  "anims": 0
+ },
+ "tabiat/PalmTree_4.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_1.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_2.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_3.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_4.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_5.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_Autumn_1.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_Autumn_2.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_Autumn_3.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_Autumn_4.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_Autumn_5.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_Snow_1.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_Snow_2.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_Snow_3.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_Snow_4.glb": {
+  "anims": 0
+ },
+ "tabiat/PineTree_Snow_5.glb": {
+  "anims": 0
+ },
+ "tabiat/Plant_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Plant_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Plant_3.glb": {
+  "anims": 0
+ },
+ "tabiat/Plant_4.glb": {
+  "anims": 0
+ },
+ "tabiat/Plant_5.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_3.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_4.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_5.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_6.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_7.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Moss_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Moss_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Moss_3.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Moss_4.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Moss_5.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Moss_6.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Moss_7.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Snow_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Snow_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Snow_3.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Snow_4.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Snow_5.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Snow_6.glb": {
+  "anims": 0
+ },
+ "tabiat/Rock_Snow_7.glb": {
+  "anims": 0
+ },
+ "tabiat/TreeStump.glb": {
+  "anims": 0
+ },
+ "tabiat/TreeStump_Moss.glb": {
+  "anims": 0
+ },
+ "tabiat/TreeStump_Snow.glb": {
+  "anims": 0
+ },
+ "tabiat/Wheat.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_3.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_4.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_5.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Autumn_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Autumn_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Autumn_3.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Autumn_4.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Autumn_5.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Dead_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Dead_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Dead_3.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Dead_4.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Dead_5.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Dead_Snow_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Dead_Snow_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Dead_Snow_3.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Dead_Snow_4.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Dead_Snow_5.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Snow_1.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Snow_2.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Snow_3.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Snow_4.glb": {
+  "anims": 0
+ },
+ "tabiat/Willow_Snow_5.glb": {
+  "anims": 0
+ },
+ "tabiat/WoodLog.glb": {
+  "anims": 0
+ },
+ "tabiat/WoodLog_Moss.glb": {
+  "anims": 0
+ },
+ "tabiat/WoodLog_Snow.glb": {
+  "anims": 0
+ },
+ "transport/Ambulance.glb": {
+  "anims": 0
+ },
+ "transport/Bicycle.glb": {
+  "anims": 0
+ },
+ "transport/Bus.glb": {
+  "anims": 0
+ },
+ "transport/SchoolBus.glb": {
+  "anims": 0
+ },
+ "transport/SquareFrameBicycle.glb": {
+  "anims": 0
+ },
+ "transport/Taxi.glb": {
+  "anims": 0
+ },
+ "transport/TrafficCone.glb": {
+  "anims": 0
+ },
+ "transport/TrafficLight.glb": {
+  "anims": 0
+ },
+ "transport/TrafficSign1.glb": {
+  "anims": 0
+ },
+ "transport/TrafficSign2.glb": {
+  "anims": 0
+ },
+ "transport/TrafficSign3.glb": {
+  "anims": 0
+ },
+ "transport/Train.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bathroom_Bathtub.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bathroom_Mirror1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bathroom_Mirror2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bathroom_Shower1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bathroom_Sink.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bathroom_Toilet.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bathroom_Toilet2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bathroom_ToiletPaper.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bathroom_ToiletPaperPile.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bathroom_Towel.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bathroom_WashingMachine.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bed_Bunk.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bed_King.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bed_Single.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Bookshelf.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Carpet_1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Carpet_2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Carpet_Round.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Chair_1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Chair_2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Chair_3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Chair_4.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Column_Round1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Column_Round2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Column_Round3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Column_SquareBig.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Column_SquareSmall.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Couch_L.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Couch_Large1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Couch_Large2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Couch_Large3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Couch_Medium1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Couch_Medium2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Couch_Small1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Couch_Small2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Curtains_Double.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Curtains_Single.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Door_1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Door_2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Door_3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Door_4.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Door_5.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Door_6.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Door_7.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Door_8.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Door_9.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Door_Double.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Drawer_1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Drawer_2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Drawer_3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Drawer_4.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Drawer_5.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Fireplace.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Fork.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Houseplant_1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Houseplant_2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Houseplant_3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Houseplant_4.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Houseplant_5.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Houseplant_6.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Houseplant_7.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Houseplant_8.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Kitchen_1Drawers.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Kitchen_2Drawers.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Kitchen_3Drawers.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Kitchen_Cabinet1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Kitchen_Cabinet2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Kitchen_CabinetSmall.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Kitchen_Fridge.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Kitchen_Oven.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Kitchen_Oven_Large.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Kitchen_Sink.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Knife.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Ceiling1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Ceiling2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Ceiling3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Ceiling4.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Ceiling5.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Ceiling6.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_CeilingSingle.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Chandelier.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Cube.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Cube2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Desk.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Floor1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Floor2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Floor3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Floor4.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Icosahedron.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Icosahedron2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Small.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Stand1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Light_Stand2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/NightStand_1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/NightStand_2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/NightStand_3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Plate_1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Plate_2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Plate_3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Shelf_1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Shelf_2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Shelf_Large.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Shelf_Small1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Shelf_Small2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Shelf_Small3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Spoon.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Stool.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Table_RoundLarge.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Table_RoundSmall.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Table_RoundSmall2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Trashcan_Cylindric.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Trashcan_Green.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Trashcan_Large.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Trashcan_Small1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Trashcan_Small2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Window_Large1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Window_Large2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Window_Round1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Window_Round2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Window_Round3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Window_Small1.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Window_Small2.glb": {
+  "anims": 0
+ },
+ "uy-mebel/interyer/Window_Small3.glb": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/armchair.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/armchair_pillows.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/bed_double_A.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/bed_double_B.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/bed_single_A.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/bed_single_B.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/book_set.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/book_single.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/cabinet_medium.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/cabinet_medium_decorated.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/cabinet_small.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/cabinet_small_decorated.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/cactus_medium_A.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/cactus_medium_B.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/cactus_small_A.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/cactus_small_B.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/chair_A.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/chair_A_wood.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/chair_B.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/chair_B_wood.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/chair_C.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/chair_stool.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/chair_stool_wood.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/couch.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/couch_pillows.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/lamp_standing.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/lamp_table.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/pictureframe_large_A.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/pictureframe_large_B.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/pictureframe_medium.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/pictureframe_small_A.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/pictureframe_small_B.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/pictureframe_small_C.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/pictureframe_standing_A.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/pictureframe_standing_B.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/pillow_A.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/pillow_B.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/rug_oval_A.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/rug_oval_B.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/rug_rectangle_A.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/rug_rectangle_B.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/rug_rectangle_stripes_A.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/rug_rectangle_stripes_B.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/shelf_A_big.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/shelf_A_small.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/shelf_B_large.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/shelf_B_large_decorated.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/shelf_B_small.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/shelf_B_small_decorated.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/table_low.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/table_medium.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/table_medium_long.gltf": {
+  "anims": 0
+ },
+ "uy-mebel/kaykit/table_small.gltf": {
+  "anims": 0
+ }
+}

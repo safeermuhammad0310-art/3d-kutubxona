@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+const W = 1080, H = 1920;
+const P = new URLSearchParams(location.search);
+const SCALE = +(P.get('s') || 0.5);
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W * SCALE, H * SCALE);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+const SKY_TOP = new THREE.Color('#6f8fc0'), SKY_HOR = new THREE.Color('#ffd3a3');
+scene.fog = new THREE.Fog('#f0c8a0', 16, 75);
+
+// sky dome (warm golden hour)
+const sky = new THREE.Mesh(new THREE.SphereGeometry(200, 32, 16), new THREE.ShaderMaterial({
+  side: THREE.BackSide, depthWrite: false, fog: false,
+  uniforms: { top: { value: SKY_TOP }, hor: { value: SKY_HOR }, sun: { value: new THREE.Vector3(-0.75, 0.16, -0.64).normalize() } },
+  vertexShader: `varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
+  fragmentShader: `uniform vec3 top,hor,sun; varying vec3 vP;
+    void main(){ float h = clamp(vP.y,0.,1.); vec3 c = mix(hor, top, pow(h,0.55));
+      float s = max(dot(vP,sun),0.); c += vec3(1.,.78,.5)*pow(s,24.)*.55 + vec3(1.,.9,.75)*pow(s,900.)*2.;
+      if(vP.y<0.) c = hor; gl_FragColor = vec4(c,1.); }`
+}));
+scene.add(sky);
+
+// distant hills silhouettes
+function hills(z, col, amp, seed) {
+  const g = new THREE.PlaneGeometry(260, 30, 200, 1); const p = g.attributes.position;
+  for (let i = 0; i < p.count; i++) { const x = p.getX(i); if (p.getY(i) > 0) p.setY(i, amp * (0.6 + 0.4 * Math.sin(x * 0.05 + seed) + 0.25 * Math.sin(x * 0.13 + seed * 2))); else p.setY(i, -2); }
+  const m = new THREE.Mesh(g, new THREE.MeshBasicMaterial({ color: col, fog: false })); m.position.set(0, 0, z); scene.add(m);
+}
+hills(-110, '#e2b394', 7, 1.3); hills(-80, '#c79d7f', 4.5, 4.1);
+
+// ground with procedural grass texture
+const cv = document.createElement('canvas'); cv.width = cv.height = 1024; const cx = cv.getContext('2d');
+cx.fillStyle = '#6f7d38'; cx.fillRect(0, 0, 1024, 1024);
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+for (let i = 0; i < 26000; i++) { const g = 80 + rnd() * 70; cx.fillStyle = `rgba(${g * 0.85 + 30},${g + 30},${g * 0.35},${0.35 + rnd() * 0.4})`; cx.fillRect(rnd() * 1024, rnd() * 1024, 2 + rnd() * 3, 2 + rnd() * 6); }
+const gtex = new THREE.CanvasTexture(cv); gtex.wrapS = gtex.wrapT = THREE.RepeatWrapping; gtex.repeat.set(30, 30); gtex.colorSpace = THREE.SRGBColorSpace; gtex.anisotropy = 8;
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(220, 220), new THREE.MeshStandardMaterial({ map: gtex, roughness: 1 }));
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+
+// grass blades (instanced) with wind
+const blade = new THREE.PlaneGeometry(0.03, 0.2, 1, 3); blade.translate(0, 0.1, 0);
+{ const p = blade.attributes.position; for (let i = 0; i < p.count; i++) { const y = p.getY(i) / 0.2; p.setX(i, p.getX(i) * (1 - y * 0.9)); } }
+const N = 60000; const grass = new THREE.InstancedMesh(blade, new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.9, side: THREE.DoubleSide }), N);
+const uTime = { value: 0 };
+grass.material.onBeforeCompile = (sh) => { sh.uniforms.uTime = uTime;
+  sh.vertexShader = 'uniform float uTime;\n' + sh.vertexShader.replace('#include <begin_vertex>',
+    `#include <begin_vertex>
+     float hh = position.y/0.2; vec4 wp = instanceMatrix*vec4(0.,0.,0.,1.);
+     transformed.x += sin(uTime*1.6 + wp.x*0.7 + wp.z*0.4)*0.05*hh*hh; transformed.z += cos(uTime*1.3 + wp.x*0.5)*0.03*hh*hh;`); };
+const dm = new THREE.Object3D(), col = new THREE.Color();
+for (let i = 0; i < N; i++) {
+  const r = 0.2 + Math.pow(rnd(), 0.8) * 13, a = rnd() * Math.PI * 2;
+  dm.position.set(Math.cos(a) * r, 0, Math.sin(a) * r - 1); dm.rotation.set((rnd() - 0.5) * 0.4, rnd() * Math.PI, (rnd() - 0.5) * 0.4);
+  const s = 0.6 + rnd() * 0.9; dm.scale.set(1, s, 1); dm.updateMatrix(); grass.setMatrixAt(i, dm.matrix);
+  col.setHSL(0.17 + rnd() * 0.07, 0.45 + rnd() * 0.2, 0.26 + rnd() * 0.16); grass.setColorAt(i, col);
+}
+grass.receiveShadow = true; scene.add(grass);
+
+// light: ONE warm key (low sun, behind-left = rim), soft sky fill
+scene.add(new THREE.HemisphereLight('#b9cdf0', '#5c5230', 0.75));
+const sunL = new THREE.DirectionalLight('#ffcf98', 4.2); sunL.position.set(-9, 5.5, -6);
+sunL.castShadow = true; sunL.shadow.mapSize.set(2048, 2048); sunL.shadow.camera.left = -5; sunL.shadow.camera.right = 5; sunL.shadow.camera.top = 5; sunL.shadow.camera.bottom = -5;
+sunL.shadow.bias = -0.0004; sunL.shadow.radius = 4; scene.add(sunL);
+const fill = new THREE.DirectionalLight('#ffe9d6', 0.55); fill.position.set(6, 4, 8); scene.add(fill);
+
+const camera = new THREE.PerspectiveCamera(30, W / H, 0.1, 500);
+let mixer, acts = {}, ready = false, cow;
+new GLTFLoader().load('../model/scene.gltf', (g) => {
+  cow = g.scene; const box = new THREE.Box3().setFromObject(cow); const sz = box.getSize(new THREE.Vector3());
+  const k = 1.45 / sz.y; cow.scale.setScalar(k); box.setFromObject(cow); cow.position.y -= box.min.y;
+  const c = box.getCenter(new THREE.Vector3()); cow.position.x -= c.x; cow.position.z -= c.z;
+  cow.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; if (o.material) { o.material.roughness = 0.85; o.material.metalness = 0; } } });
+  scene.add(cow); window.SIZE = [sz.x * k, sz.y * k, sz.z * k];
+  mixer = new THREE.AnimationMixer(cow);
+  for (const a of g.animations) { const ac = mixer.clipAction(a); ac.play(); ac.setEffectiveWeight(0); acts[a.name.split('|')[1]] = ac; }
+  window.CLIPS = g.animations.map(a => [a.name, a.duration]); ready = true;
+});
+window.isReady = () => ready;
+
+const sm = (x) => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
+// timeline: list of [clip, start, end, speed]; crossfades of 0.35 s
+const TL = [['idle1', 0, 3.9, 1], ['Attack1', 3.6, 5.1, 0.8], ['idle2', 4.8, 9.5, 1]];
+window.DUR = 9.0;
+window.render = (t) => {
+  uTime.value = t;
+  if (P.get('clip')) { for (const k in acts) acts[k].setEffectiveWeight(0); const a = acts[P.get('clip')]; a.setEffectiveWeight(1); a.time = t % a.getClip().duration; }
+  else {
+    for (const k in acts) acts[k].setEffectiveWeight(0);
+    for (const [n, a, b, sp] of TL) { if (t < a || t > b) continue; const w = Math.min(sm((t - a) / 0.35), sm((b - t) / 0.35)); const ac = acts[n];
+      ac.setEffectiveWeight(a === 0 ? (t > b - 0.35 ? sm((b - t) / 0.35) : 1) : w); const d = ac.getClip().duration; ac.time = Math.min(d - 0.001, ((t - a) * sp) % (n.startsWith('idle') ? d : 1e9)); }
+  }
+  mixer.update(0);
+  // camera: slow push-in + gentle orbit, low angle (cow looks grand)
+  const k = t / window.DUR; const ang = 0.62 + 0.28 * k; const dist = 9.4 - 1.8 * sm(k);
+  camera.position.set(Math.sin(ang) * dist, 0.95, Math.cos(ang) * dist);
+  camera.lookAt(0.2, 0.95, 0);
+  renderer.render(scene, camera);
+};
+</script></body></html>
